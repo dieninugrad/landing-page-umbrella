@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page Umbrella Project</title>
+
+    <link rel="icon" type="image/png" href="img/favico.png">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header class="navbar-container">
+        <div class="logo">
+            <img src="img/umbrellaproject-logo.png" alt="Umbrella Project">
+        </div>
+        <div class="menu-toggle" id="mobile-menu">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+        <nav class="nav-list">
+            <ul>
+                <li><a href="#">Beranda</a></li>
+                <li><a href="#">Layanan</a></li>
+                <li><a href="#">Produk</a></li>
+                <li><a href="https://www.dicoding.com/users/dieninugrad/academies" target="_blank">Developer</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>
+                Make Your Creative Ideas
+            </h1>
+            <p>Signage bukan cuma penanda, tapi identitas bisnismu. <br> Percayakan pada kami untuk hasil yang memukau!</p>
+            <div class="hero-button">
+                <a href="#" class="btn-primary">Konsultasi Sekarang</a>
+            </div>
+        </div>
+    </section>
+
+    <main>
+        <div class="main-content">
+            <article>
+                <div class="container">
+                    <img src="img/umbrellaproject-logo.png" alt="Umbrella Project">
+                    <div class="box-container">
+                        <h2>Umbrella Project</h2>
+                        <p>
+                            Kami adalah penyedia jasa Advertising yang berpengalaman sejak 2020. Kami fokus pada promosi dan branding bisnis melalui media fisik. Layanan kami dijamin berkualitas yang dikerjakan oleh tenaga profesional serta berpengalaman.
+                        </p>
+                    </div>
+                </div>
+            </article>
+
+            <aside>
+                <span><img src="img/umbrella-outerline.png" alt="Umbrella Project"></span>
+                <h3>Informasi Kontak</h3>
+                <ul>
+                    <li>
+                        <i class="fa-solid fa-clock"></i>
+                        <div class="aside-content">
+                            <h4>Jam Operasional</h4>
+                            <p>Senin-Minggu: 09.00-17.00 WIB</p>
+                            <p>Konsultasi 24 Jam</p>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <div class="aside-content">
+                            <h4>Whatsapp</h4>
+                            <p><a href="https://wa.me/+62895324169963" target="_blank">Admin 1 - Rifky</a></p>
+                            <p><a href="https://wa.me/+6287839231926" target="_blank">Admin 2 - Anan</a></p>
+                            <p><a href="https://wa.me/+62895377348555" target="_blank">Admin 3 - Sigit</a></p>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-location-dot fa-fw"></i>
+                        <div class="aside-content">
+                            <h4>Alamat Workshop</h4>
+                            <p>Patangpuluhan, Wirobrajan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55251</p>
+                        </div>
+                    </li>
+                    <li>
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3952.8204466493544!2d110.34814117416575!3d-7.808823892211621!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a57950f234081%3A0xe32fee6a99897b41!2sUmbrella%20Project!5e0!3m2!1sid!2sin!4v1773738606912!5m2!1sid!2sin" width="300" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </li>
+                </ul>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-buttons">
+            <p>
+                <a href="#">Tentang Kami</a>
+                &nbsp; &#8226; &nbsp;
+                <a href="#">Kontak</a>
+            </p>
+        </div>
+        <div class="copyright">
+            <p>&#169; 2026 Umbrella Project</p>
+        </div>
+    </footer>
+
+    <script>
+        const menuToggle = document.getElementById('mobile-menu');
+        const navList = document.querySelector('.nav-list');
+
+        menuToggle.addEventListener('click', function() {
+            navList.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
